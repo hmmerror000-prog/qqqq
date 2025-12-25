@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ai-foreground: #171717;
+  --color-ai-muted: #F3F4F6;
+  --color-ai-white: #FFFFFF;
+  
+  --radius-ai: 1rem;
+}
+
+@layer utilities {
+  .bg-ai-gradient {
+    background: linear-gradient(to right, #ffafbd, #ffc3a0, #2193b0, #6dd5ed);
+  }
+  
+  .text-ai-gradient {
+    background: linear-gradient(to right, #ffafbd, #ffc3a0, #2193b0, #6dd5ed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .border-ai-gradient {
+    position: relative;
+    background: linear-gradient(#fff, #fff) padding-box,
+                linear-gradient(to right, #ffafbd, #ffc3a0, #2193b0, #6dd5ed) border-box;
+    border: 1px solid transparent;
+  }
+}
+
+body {
+  background-color: var(--color-ai-white);
+  color: var(--color-ai-foreground);
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
